@@ -1,0 +1,9 @@
+https://www.cancerimagingarchive.net/collection/ispy2/
+https://www.cancerimagingarchive.net/collection/acrin-6698/
+https://www.cancerimagingarchive.net/collection/duke-breast-cancer-mri/
+https://www.cancerimagingarchive.net/collection/breast-mri-nact-pilot/
+https://idc-open-metadata.s3.amazonaws.com/bigquery_export/idc_v25_clinical/ispy2_clinical/000000000000.parquet
+https://idc-open-metadata.s3.amazonaws.com/bigquery_export/idc_v25_clinical/acrin_6698_clinical/000000000000.parquet
+https://idc-open-metadata.s3.amazonaws.com/bigquery_export/idc_v25_clinical/duke_breast_cancer_mri_clinical/000000000000.parquet
+https://idc-open-metadata.s3.amazonaws.com/bigquery_export/idc_v25_clinical/breast_mri_nact_pilot_clinical/000000000000.parquet
+https://www.cancerimagingarchive.net/wp-content/uploads/ISPY2-Cohort1-inclu-ACRIN6698-full-manifest.tcia

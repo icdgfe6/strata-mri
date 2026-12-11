@@ -1,0 +1,18 @@
+repos:
+  - repo: local
+    hooks:
+      - id: study-lint
+        name: Check study sources
+        language: system
+        entry: ruff check
+        types: [python]
+      - id: study-format
+        name: Check study formatting
+        language: system
+        entry: black --check --workers 1
+        types: [python]
+      - id: study-imports
+        name: Check import ordering
+        language: system
+        entry: isort --check-only
+        types: [python]

@@ -1,0 +1,10 @@
+name: strata-trajectory
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - poppler
+  - pip
+  - pip:
+      - -r requirements.txt
+      - -e .

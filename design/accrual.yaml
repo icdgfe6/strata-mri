@@ -1,0 +1,17 @@
+width: 192
+state: 64
+blocks: 4
+capacity: 2
+dropout: 0.10
+rate: 0.0003
+decay: 0.0001
+batch: 16
+epochs: 40
+strength: 1.0
+floor: 0.22
+sites: ABCDEF
+seed: 37
+projection: true
+last_only: false
+selective: true
+fisher: true

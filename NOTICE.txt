@@ -1,0 +1,8 @@
+The Cancer Imaging Archive
+
+ISPY2 v1                     10.7937/TCIA.D8Z0-9T85        CC BY 4.0
+ACRIN-6698 v1                10.7937/TCIA.KK02-6D95        CC BY 4.0
+Duke-Breast-Cancer-MRI v3    10.7937/TCIA.e3sv-re93        CC BY-NC 4.0
+Breast-MRI-NACT-Pilot v3     10.7937/K9/TCIA.2016.QHsyhJKy CC BY 3.0
+
+Clinical tables and imaging metadata are distributed by the NCI Imaging Data Commons, release 25. The imaging series catalogue is from idc-index-data 25.1.0. Collection-specific data attribution and licence terms are provided at the collection pages in dataset_urls.txt.

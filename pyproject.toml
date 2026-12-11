@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "strata-breast-trajectory"
+version = "0.1.0"
+description = "Continual selective state-space modeling for distinguishing treatment fibrosis from viable breast tumor"
+requires-python = ">=3.11"
+dependencies = ["torch==2.11.0","numpy==2.4.3","scipy==1.17.1","scikit-learn==1.8.0","omegaconf==2.3.0","pydicom==3.0.1","duckdb==1.5.1"]
+
+[project.scripts]
+strata = "strata.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["code"]
+include = ["strata*"]
+
+[tool.black]
+target-version = ["py311"]
+line-length = 105
+
+[tool.isort]
+profile = "black"
+line_length = 105
+
+[tool.ruff]
+line-length = 105
+
+[tool.mypy]
+strict = true
+mypy_path = "code"
+
+[[tool.mypy.overrides]]
+module = ["scipy.*", "sklearn.*"]
+ignore_missing_imports = true

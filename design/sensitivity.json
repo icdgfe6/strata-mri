@@ -1,0 +1,66 @@
+{
+  "source": "Appendix B, Table 11",
+  "selection": "Development only at A and B",
+  "grid": {
+    "state": [
+      32,
+      64,
+      128
+    ],
+    "width": [
+      128,
+      192,
+      256
+    ],
+    "blocks": [
+      2,
+      4,
+      6
+    ],
+    "kinetic_tokens": [
+      7,
+      11,
+      15
+    ],
+    "rate": [
+      0.0001,
+      0.0003,
+      0.001
+    ],
+    "batch": [
+      8,
+      16,
+      32
+    ],
+    "epochs": [
+      20,
+      40,
+      60
+    ],
+    "strength": [
+      0.1,
+      1,
+      10
+    ],
+    "floor": [
+      0.1,
+      0.22,
+      0.4
+    ],
+    "capacity": [
+      1,
+      2,
+      3
+    ],
+    "dropout": [
+      0,
+      0.1,
+      0.2
+    ],
+    "decay": [
+      1e-05,
+      0.0001,
+      0.001
+    ]
+  }
+}
